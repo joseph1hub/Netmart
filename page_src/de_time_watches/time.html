@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Time Watches || Experience awesome wears of your choice</title>
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="/styles/time.css">
+
+    <!-- icon code link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- swiper code link -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+
+</head>
+<body>
+<!-- Header section starts -->
+
+<header>
+  <a href="#" class="logo">De Time Watches</a>
+
+  <form action="">
+    <input type="search" id="search-bar" placeholder="Search for wears...">
+    <label for="search-bar" class="fas fa-search"></label>
+  </form>
+
+   
+  <div class="icons">                         
+    <span id="searcher" class="fa-solid fa-search"></span>
+    <span id="search-icon-close" style="display: none;" class="fa-solid fa-x"></span>
+    <span id="theme-toggler" class="fa-solid fa-moon"></span>
+    <span id="menu-bar" class="fa-solid fa-bars"></span>
+  </div>
+</header>
+
+
+<div class="header-bar" id="header-bar">
+  <form action="">
+    <input type="search"  id="searchInput" placeholder="Search for wears...">
+    <label for="search-bar" class="fas fa-search"></label>
+  </form>
+</div>
+<!-- Header section ends -->
+
+
+ <!-- search infomation starts -->
+ <div class="results" id="resultsBox">
+    <div class="result-item"></div>
+ </div>
+ <p id="noResult" class="no-result">oops!! Currently Not Available.</p>
+<!-- search infomation ends -->
+
+
+
+<!-- Navbar section starts -->
+  <div class="nav__menu">
+      <a href="/index.html" class="fas fa-house"><span>Home</span></a>
+      <a href="#" class="fa-solid fa-clock active"><span>WristWatch</span></a>
+      <a class="fa-solid fa-shoe-prints" href="/page_src/shoe_perb/shoe.html"><span>Footwears</span></a>
+      <a href="/page_src/check-out.html" class="fa-solid fa-credit-card"><span>Checkout</span></a>
+  </div>
+
+<nav class="navbar">
+  <div class="user">
+    <img src="/images/full stack dev.jpg" alt="ads-discount-image-on-display">
+    <h3>Season Discount</h3>
+  </div>
+
+  <div class="links">
+    <a href="/index.html">Home</a>
+    <a href="#product"><span>Products</span></a>
+    <a href="/page_src/check-out.html">Review items</a>
+  </div>
+
+  <div class="fas fa-times" id="close"></div>
+</nav>
+
+<!-- Navbar section ends -->
+
+
+<!-- header section starts -->
+<div class="header-two">
+  <div class="icons">                     
+    <a href="/page_src/check-out.html" class="fa-solid fa-cart-shopping"></a>
+    <div class="cart-items-count js-cart-quantity">0</div>
+  </div>
+</div>
+<section class="home" id="home">
+  <div class="content">
+    <span>Time Watches</span>
+    <h3>50% discount</h3>
+    <a href="/page_src/product.html" class="btn" id="icons-motion">Buy Now</a>
+  </div>
+</section>
+
+<!-- header section ends -->
+
+
+
+<!-- select items section begins -->
+<div class="items js-products-grid">
+
+</div>
+
+
+
+
+
+<div class="items">
+  <div class="items__container">
+    <img src="/images/flipper/crrju_redd.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>RED CRRJU WATCH</h2>
+      <p>&#8358;45,000</p>
+      <!-- <div class="qty-pill">
+        <button class="decrease">-</button>
+        <span class="value">1</span>
+        <button class="increase">+</button>
+      </div> -->
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/flipper/de_time_black.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>BLACK CRRJU WATCH</h2>
+      <p>&#8358;45,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/flipper/de_time_gold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>GOLD CRRJU WATCH</h2>
+      <p>&#8358;45,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/flipper/de_time_red.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>RED CRRJU WATCH</h2>
+      <p>&#8358;45,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+  <div class="items__container">
+    <img src="/images/flipper/red_gshock.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>RED G-SHOCK</h2>
+      <p>&#8358;35,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+  <div class="items__container">
+    <img src="/images/flipper/white_crrju.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>WHITE </br> CRRJU</h2>
+      <p>&#8358;45,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+</div>
+
+
+<!-- select items section ends -->
+
+
+
+<!-- product section begins -->
+
+<section class="products" id="products">
+
+  <h1 class="heading">casual <span>wears</span></h1>
+
+  <div class="swiper mySwiper product-slider">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="slide">
+          <div class="image">
+            <img src="/images/flipper/grey_gshock.jpg" alt="products-image-cloth">
+          </div>
+          <div class="content">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>( 250 reviews )</span>
+            </div>
+            <h3>GREY G-SHOCK</h3>
+            <div class="price">&#8358;35,000 <span>&#8358;40,000</span></div>
+            <a href="/page_src/product.html" class="btn">add to cart</a>
+            <a href="/page_src/product.html" class="btn">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="swiper-slide">
+        <div class="slide">
+          <div class="icons" id="icons-motion">
+          <div class="image">
+            <img src="/images/product.png" alt="products-image-cloth">
+          </div>
+          <div class="content">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>( 250 reviews )</span>
+            </div>
+            <h3>Hoodies</h3>
+            <div class="price">&#8358;10,000 <span>&#8358;15,000</span></div>
+            <a href="#" class="btn">add to cart</a>
+            <a href="/page_src/product.html" class="btn">More..</a>
+          </div>
+        </div>
+      </div> -->
+    </div>
+     <div class="swiper-button-next"></div>
+     <div class="swiper-button-prev"></div>
+  </div>
+
+</section>
+<!-- product section ends -->
+
+
+
+
+<!-- select items section begins -->
+
+<div class="items">
+  <div class="items__container">
+    <img src="/images/chronograph/black.jpg" alt="item-image">
+    <div class="items__content"><br>
+      <h2>Black Rolex</h2><br>
+      <p>&#8358;35,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/chronograph/gold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Gold Rolex</h2>
+      <p>&#8358;35,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/chronograph/goldnsilver.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>G & S Rolex</h2>
+      <p>&#8358;35,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/chronograph/rolex-bluensilver.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Blue Rolex</h2>
+      <p>&#8358;35,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+  <div class="items__container">
+    <img src="/images/chronograph/silver.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Silver Rolex</h2>
+      <p>&#8358;35,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+  
+  <!-- <div class="items__container">
+    <img src="/images/product.png" alt="item-image">
+    <div class="items__content">
+      <h2>CeLine</h2>
+      <p>&#8358;14,000</p>
+      <div class="qty-pill">
+        <button class="decrease">-</button>
+        <span class="value">1</span>
+        <button class="increase">+</button>
+      </div>
+      <button id="button">add to cart</button>
+    </div>
+  </div>   -->
+</div>
+
+<div class="items">
+  <div class="items__container">
+    <img src="/images/patek semi rubber/black.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Black Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/patek semi rubber/bluengold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Blue & Gold Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/patek semi rubber/bluensilver.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Blue and Silver Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/patek semi rubber/green.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Green</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+  <div class="items__container">
+    <img src="/images/patek semi rubber/orange.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Orange Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+  <div class="items__container">
+    <img src="/images/patek semi rubber/orangengold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Orange & Gold Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+  <div class="items__container">
+    <img src="/images/patek semi rubber/black2.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Black Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+  <div class="items__container">
+    <img src="/images/patek semi rubber/blackngold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Black & Gold Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+  <div class="items__container">
+    <img src="/images/patek semi rubber/greengold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Green & Gold Patek</h2>
+      <p>&#8358;27,500</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+</div>
+
+<div class="items">
+  <div class="items__container">
+    <img src="/images/patek watches/2gold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Two Gold Patek</h2>
+      <p>&#8358;26,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/patek watches/2silver.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Two Silver Patek</h2>
+      <p>&#8358;26,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/patek watches/3pairs-gold.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Three Golden Patek</h2>
+      <p>&#8358;26,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+
+  <div class="items__container">
+    <img src="/images/patek watches/3pairs-silver.jpg" alt="item-image">
+    <div class="items__content">
+      <h2>Three Silver Patek</h2>
+      <p>&#8358;26,000</p>
+      <button id="button">add to cart</button>
+    </div>
+  </div>  
+
+ 
+</div>
+
+<!-- select items section ends -->
+
+
+
+<!-- comment section starts-->
+<section class="comment" id="comment">
+  <h1 class="heading"> <span>comment</span> your thoughts</h1>
+
+    <div class="contact-form">
+      <form action="">
+        <input type="" placeholder="name" required>
+        <input type="email" placeholder="email">
+        <textarea name="" id="" cols="40" rows="10" placeholder="enter your message"></textarea>
+        <input type="submit" value="submit" class="btn">
+      </form>
+    </div>
+</section>
+
+<!-- comment section ends-->
+
+
+
+
+<!--  footer section starts  -->
+    <div class="footer__container">
+      <div class="footer__links">
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>About Us</h2>
+            <a href="/">How it works</a>
+            <a href="/">Testimonials</a>
+            <a href="/">Careers</a>
+            <a href="/">Investments</a>
+            <a href="/">Terms of service</a>
+          </div>
+          <div class="footer__link--items">
+            <h2>Contact Us</h2>
+            <a href="/">Contact</a>
+            <a href="/">Support</a>
+            <a href="/">Destinations</a>
+            <a href="/">Advertisement</a>
+            <a href="/">Publication</a>
+          </div>
+        </div>
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>Brands Website</h2>
+            <a href="/">Stack Coin</a>
+            <a href="/">Creativa</a>
+            <a href="/">Black Boxx Collections</a>
+            <a href="/">Graphics</a>
+            <a href="/">Elite</a>
+          </div>
+          <div class="footer__link--items">
+            <h2>Social Media</h2>
+            <a href="/">Youtube</a>
+            <a href="/">Whatsapp</a>
+            <a href="/">X</a>
+            <a href="/">LinkedIn</a>
+            <a href="/">Discord</a>
+          </div>
+        </div>
+      </div>
+      <div class="social__media">
+        <div class="social__media--wrap">
+          <div class="footer__logo">
+            <a href="/" id="footer__logo"><i class="fa-solid fa-layer-group"></i>GATORWEARS</a>
+          </div>
+          <p class="website__right">&copy; GATORWEARS 2025. All rights reserved</p>
+          <div class="social__icons">
+            <a href="https://www.facebook.com/josephjose550" class="social__icon--link" target="_blank">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://www.instagram.com/josephjunior550?igsh=YzljYTK1ODg3Zg==" class="social__icon--link" target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://discord.com/users/1319441945747132518" class="social__icon--link" target="_blank">
+              <i class="fa-brands fa-discord"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://x.com/JosephJose21535?s=09" class="social__icon--link" target="_blank">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://ng.linkedin.com/in/joseph-joseph-67398430a" class="social__icon--link" target="_blank">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- swiper Javascript code link -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<!-- custom Javascript code link -->
+  
+  <script src="/Javascripts/time.js"></script>
+  <script type="module" src="/Javascripts/amazon.js"></script>
+
+</body>
+</html>

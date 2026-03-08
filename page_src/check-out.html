@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NET MARCHE || make quick payment for your wears</title>
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="/styles/check-out.css">
+
+    <!-- icon code link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- swiper code link -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+
+</head>
+<body>
+<!-- Header section starts -->
+
+<header>
+  <a href="#" class="logo">Net Marche</a>
+
+  <form action="">
+    <input type="search" id="search-bar" placeholder="Search for wears...">
+    <label for="search-bar" class="fas fa-search"></label>
+  </form>
+
+   
+  <div class="icons">
+      <span id="theme-toggler" class="fa-solid fa-moon"></span>
+      <span id="menu-bar" class="fa-solid fa-bars"></span>
+    </div>
+  </div>
+
+</header> 
+<!-- Header section ends -->
+
+
+
+<!-- Navbar section starts -->
+  <div class="nav__menu">
+      <a href="/index.html" class="fas fa-house"><span>Home</span></a>
+      <a class="fa-solid fa-clock" href="/page_src/de_time_watches/time.html"><span>WristWatch</span></a>
+      <a class="fa-solid fa-shoe-prints" href="/page_src/shoe_perb/shoe.html"><span>Footwears</span></a>
+      <a href="#" class="fa-solid fa-credit-card active"><span>Checkout</span></a>
+  </div>
+
+<nav class="navbar">
+  <div class="user">
+    <img src="/images/full stack dev.jpg" alt="ads-discount-image-on-display">
+    <h3>Season Discount</h3>
+  </div>
+
+  <div class="links">
+    <a href="/index.html">Home</a>
+    <a href="/page_src/de_time_watches/time.html">Products</a>
+    <a href="#">Review items</a>
+  </div>
+
+  <div class="fas fa-times" id="close"></div>
+</nav>
+
+<!-- Navbar section ends -->
+
+
+
+
+<!-- summary section begins -->
+<div class="summary js-payment-summary">
+  <h2>TOTAL ORDER</h2>
+  <div class="summary_container">
+    <div class="left-section">
+      <div class="order_items">Item(s)</div>
+      <div class="total-items">Cost</div>
+      <div class="delivery">Delivery</div>
+    </div>
+    <div class="right-section">
+      <div><span>0</span></div>
+      <div class="order-total-amount">&#8358;0</div>
+      <div class="delivery-cost">&#8358;0</div>
+    </div>
+
+    <div class="total">Total</div>
+
+    <div class="total-amount">&#8358;<span>0</span> </div>
+  </div>
+</div>
+
+
+<!-- summary section ends -->
+
+<!-- warning section starts -->
+<div class="warnings">
+  <div class="warning-container">
+    <h2>~ WARNING!!! ~</h2>
+    <p>
+      • By completing your purchase, you agree to our terms and condition.
+    </p>
+    <p>
+      • All sale are final. No refund or will be given unless otherwise stated.
+    </p>
+    <p>
+      • Some payment may incur additional fee.
+    </p>
+    <p>
+      • Your connection and information are secure.
+    </p>
+    <p>
+      • Transfer the exact fee with P.O.P (proof of payment) to prevent issues.
+    </p>
+  </div>
+</div>
+<!-- warning section ends -->
+
+
+<!-- selected items starts -->
+     <h2 class="selected_header">Added item(s)</h2>
+
+  <div class="selected js-order-summary">
+    <!-- <div class="selects">
+      <button class="remove">&times;</button>
+      <div class="selected-container">
+      <button class="remove js-delete-link" data-product-id="${matchingProduct.id}">&times;</button>
+        <div class="image-section"> <img style="width: 100%; height: 100%; object-fit: cover;" src="/images/crrju_scroll.jpg" alt="product-image"><span></span></div>
+        <div class="info-section">
+          <div class="name-section">
+            Name 
+            <span>Black & white CRRJU</span>
+          </div>
+          <div class="price">
+          price <span>&#8358; 45,000</span>
+          </div>
+          <div class="quantity">
+            Quantity 
+            <span>2</span>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+  </div>
+
+<!-- selected items ends -->
+
+
+
+<!-- bank details section starts -->
+ <div class="details">
+  <div class="details-container">
+    <h2>TRANSFER</h2>
+    <div class="info-card">
+      <div class="right-section">
+        <h4>BANK</h4>
+        <h4>NUMBER</h4>
+        <h4>NAME</h4>
+      </div>
+      <div class="left-section">
+        <h4>FIDELITY</h4>
+        <h4>1234567890 <span><i class="fa-solid fa-copy" id="copy"></i></span></h4>
+        <h4>JOSEPH JOSEPH</h4>
+      </div>
+    </div>
+  </div>
+ </div>
+<!-- bank details section ends -->
+
+
+
+
+<!-- customer details section begins -->
+  <div class="customer">
+    <h2>CUSTOMER INFO</h2>
+    <div class="information">
+      <p><span>NAME</span><input type="text" maxlength="25" placeholder="full name"></p>
+      <p><span>EMAIL</span><input type="email" name="" id="" placeholder="example@gmail.com"></p>
+      <p><span>PHONE NO.</span><input type="number" max="11" id="number-sec" placeholder="01234567890"></p>
+    </div>
+
+
+    <h3>Proof Of Payment</h3>
+    <div class="folder">
+      <div class="container">
+        <div id="image-container"></div>
+      </div>
+      <div class="folder-container">
+        <input type="file" accept="image/*" name="" id="image-input">
+        <button class="file-input-button">+</button>
+      </div>
+    </div>
+    <button class="pop-btn">Submit</button>
+  </div>
+<!-- customer details section ends -->
+
+
+
+<!--  footer section starts  -->
+    <div class="footer__container">
+      <div class="footer__links">
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>About Us</h2>
+            <a href="/">How it works</a>
+            <a href="/">Testimonials</a>
+            <a href="/">Careers</a>
+            <a href="/">Investments</a>
+            <a href="/">Terms of service</a>
+          </div>
+          <div class="footer__link--items">
+            <h2>Contact Us</h2>
+            <a href="/">Contact</a>
+            <a href="/">Support</a>
+            <a href="/">Destinations</a>
+            <a href="/">Advertisement</a>
+            <a href="/">Publication</a>
+          </div>
+        </div>
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>Brands Website</h2>
+            <a href="/">Stack Coin</a>
+            <a href="/">Creativa</a>
+            <a href="/">Black Boxx Collections</a>
+            <a href="/">Graphics</a>
+            <a href="/">Elite</a>
+          </div>
+          <div class="footer__link--items">
+            <h2>Social Media</h2>
+            <a href="/">Youtube</a>
+            <a href="/">Whatsapp</a>
+            <a href="/">X</a>
+            <a href="/">LinkedIn</a>
+            <a href="/">Discord</a>
+          </div>
+        </div>
+      </div>
+      <div class="social__media">
+        <div class="social__media--wrap">
+          <div class="footer__logo">
+            <a href="/" id="footer__logo"><i class="fa-solid fa-layer-group"></i>GATORWEARS</a>
+          </div>
+          <p class="website__right">&copy; GATORWEARS 2025. All rights reserved</p>
+          <div class="social__icons">
+            <a href="https://www.facebook.com/josephjose550" class="social__icon--link" target="_blank">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://www.instagram.com/josephjunior550?igsh=YzljYTK1ODg3Zg==" class="social__icon--link" target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://discord.com/users/1319441945747132518" class="social__icon--link" target="_blank">
+              <i class="fa-brands fa-discord"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://x.com/JosephJose21535?s=09" class="social__icon--link" target="_blank">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+          <div class="social__icons">
+            <a href="https://ng.linkedin.com/in/joseph-joseph-67398430a" class="social__icon--link" target="_blank">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<!-- swiper Javascript code link -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<!-- custom Javascript code link -->
+  <script src="/Javascripts/check.js"></script>
+  <script type="module" src="/Javascripts/check-out.js"></script>
+
+
+</body>
+</html>

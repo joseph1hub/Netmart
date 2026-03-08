@@ -1,0 +1,87 @@
+.topic{
+  margin-top: 7rem;
+  font-size: 2rem;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.announcement .slide{
+  overflow: hidden;
+  position: relative;
+  border: .1rem solid var(--light-color);
+  border-radius: 1rem;
+  background: var(--white-color);
+  margin-top: 2rem;
+}
+
+.announcement .product-slider .slide .image{
+  padding: 1rem;
+  max-height: 10rem;
+}
+
+.announcement .product-slider .slide .image img{
+  object-fit: cover;
+}
+
+.announcement .product-slider .slide .content{
+  padding: 2rem;
+}
+
+.announcement .product-slider .slide .icons{
+  position: absolute;
+  top: 0;
+  right: 2rem;
+}
+#icons-motion{
+  transition: .2s;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 100%{
+    transform: rotate(30deg);
+  }
+  50%{
+    transform: rotate(-30deg);
+  }
+}
+
+.btnn{
+  display: inline-block;
+  margin-top: 1rem;
+  border-radius: 5rem;
+  background: var(--black-color);
+  color: var(--white-color);
+  font-size: 1.3rem;
+  padding: .9rem 3.5rem;
+  cursor: pointer;
+}
+
+.btnn:hover{
+  background: var(--blue);
+  color: #fff;
+}
+
+
+.announcement .product-slider .slide .icons a{
+  height: 5rem;
+  width: 5rem;
+  line-height: 5rem;
+  text-align: center;
+  font-size: 2rem;
+  border-radius: 50%;
+  background: var(--black-color);
+  color: var(--white-color);
+  display: block;
+  margin-top: 2rem;
+}
+
+.announcement .product-slider .slide .icons a:hover{
+  background: var(--blue);
+  color: #fff;
+}
+
+.announcement .product-slider .swiper-button-next,
+.announcement .product-slider .swiper-button-prev{
+  color: var(--black-color);
+}
